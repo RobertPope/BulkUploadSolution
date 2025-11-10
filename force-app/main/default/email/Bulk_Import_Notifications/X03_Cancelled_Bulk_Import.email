@@ -1,0 +1,19 @@
+Dear {!Bulk_Import__c.Owner},
+
+A Bulk Import Registration has been cancelled.
+
+Bulk Import Details:
+- Name: {!Bulk_Import__c.Name}
+- Event: {!Bulk_Import__c.Event__c}
+- Organization: {!Bulk_Import__c.Organization__c}
+- Total Registrations: {!Bulk_Import__c.Total_Registration__c}
+- Current Stage: {!Bulk_Import__c.Stage__c}
+- Cancelled Date: {!Bulk_Import__c.LastModifiedDate}
+
+This import has been marked as cancelled. No further processing will occur unless the stage is manually changed.
+
+If this cancellation was made in error, please contact your system administrator to review and potentially restore the import.
+
+View the record: {!Bulk_Import__c.Link}
+
+This is an automated notification from the Bulk Import Registration system.

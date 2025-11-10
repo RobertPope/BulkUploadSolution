@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>X01_Submitted_Bulk_Import_Registration</fullName>
+        <description>Notification sent when a bulk import registration is submitted for review</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Owner</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Bulk_Import_Notifications/X01_Submitted_Bulk_Import_Registration</template>
+    </alerts>
+    <alerts>
+        <fullName>X02_Completed_Bulk_Import_Registration</fullName>
+        <description>Notification sent when all registrations have been processed and sales orders created</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Owner</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Bulk_Import_Notifications/X02_Completed_Bulk_Import_Registration</template>
+    </alerts>
+    <alerts>
+        <fullName>X03_Cancelled_Bulk_Import</fullName>
+        <description>Notification sent when a bulk import is cancelled</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Owner</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Bulk_Import_Notifications/X03_Cancelled_Bulk_Import</template>
+    </alerts>
+</Workflow>

@@ -1,0 +1,20 @@
+Dear {!Bulk_Import__c.Owner},
+
+A new Bulk Import Registration has been submitted and is ready for review.
+
+Bulk Import Details:
+- Name: {!Bulk_Import__c.Name}
+- Event: {!Bulk_Import__c.Event__c}
+- Organization: {!Bulk_Import__c.Organization__c}
+- Total Registrations: {!Bulk_Import__c.Total_Registration__c}
+- Current Stage: {!Bulk_Import__c.Stage__c}
+- Submitted Date: {!Bulk_Import__c.LastModifiedDate}
+
+Next Steps:
+1. Review the submitted registration data
+2. Verify contact information and event details
+3. Use the "Submit for Approval" action when ready to proceed
+
+View the record: {!Bulk_Import__c.Link}
+
+This is an automated notification from the Bulk Import Registration system.

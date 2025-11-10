@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Bulk_Imports</fullName>
+    <columns>NAME</columns>
+    <columns>Stage__c</columns>
+    <columns>Organization__c</columns>
+    <columns>Event_Start_Date__c</columns>
+    <columns>Event_Name__c</columns>
+    <columns>Ticket_Type__c</columns>
+    <columns>Pass__c</columns>
+    <columns>Deadline_for_Bulk_Import__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>CREATEDBY_USER</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Organization__c</field>
+        <operation>notContain</operation>
+        <value>Testing</value>
+    </filters>
+    <label>All Bulk Imports</label>
+    <language>en_US</language>
+</ListView>

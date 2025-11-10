@@ -1,0 +1,21 @@
+Dear {!Bulk_Import__c.Owner},
+
+Your Bulk Import Registration has been successfully completed!
+
+Bulk Import Details:
+- Name: {!Bulk_Import__c.Name}
+- Event: {!Bulk_Import__c.Event__c}
+- Organization: {!Bulk_Import__c.Organization__c}
+- Total Registrations: {!Bulk_Import__c.Total_Registration__c}
+- Sales Orders Created: {!Bulk_Import__c.Number_of_Sales_Orders__c}
+- Current Stage: {!Bulk_Import__c.Stage__c}
+- Completed Date: {!Bulk_Import__c.LastModifiedDate}
+
+Summary:
+All registration data has been processed, contacts have been matched or created, and sales orders have been generated. The registrations are now ready for posting.
+
+You can now use the "Post All Sales Orders" action to complete the process and finalize the registrations.
+
+View the record: {!Bulk_Import__c.Link}
+
+This is an automated notification from the Bulk Import Registration system.

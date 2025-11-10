@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage__c</fullName>
+    <label>Stage</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Ready for Import</fullName>
+                <default>true</default>
+                <label>Ready for Import</label>
+            </value>
+            <value>
+                <fullName>Import Successful</fullName>
+                <default>false</default>
+                <label>Import Successful</label>
+            </value>
+            <value>
+                <fullName>Submitted for Approval</fullName>
+                <default>false</default>
+                <label>Submitted for Approval</label>
+            </value>
+            <value>
+                <fullName>Orders Created</fullName>
+                <color>#FF0000</color>
+                <default>false</default>
+                <label>Orders Created</label>
+            </value>
+            <value>
+                <fullName>Posting Orders</fullName>
+                <default>false</default>
+                <label>Posting Orders</label>
+            </value>
+            <value>
+                <fullName>Cancelled</fullName>
+                <color>#FF0000</color>
+                <default>false</default>
+                <label>Cancelled</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <color>#33CC00</color>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>Waiting_for_Processing</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Waiting for Processing</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

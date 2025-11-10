@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Event_Name__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <label>Event Name</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Please select an Event that is greater than today.</errorMessage>
+        <filterItems>
+            <field>EventApi__Event__c.EventApi__End_Date__c</field>
+            <operation>greaterOrEqual</operation>
+            <value>4/26/2023</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>EventApi__Event__c</referenceTo>
+    <relationshipLabel>Bulk Imports</relationshipLabel>
+    <relationshipName>Bulk_Imports</relationshipName>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>
